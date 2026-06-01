@@ -1,0 +1,70 @@
+step 0: val_loss=248.7393
+step 500: val_loss=2.2966
+step 1000: val_loss=2.0464
+step 1500: val_loss=2.0368
+step 2000: val_loss=1.9853
+step 2500: val_loss=2.0737
+step 3000: val_loss=1.9961
+step 3500: val_loss=2.1012
+step 4000: val_loss=2.0859
+step 4500: val_loss=2.0088
+step 5000: val_loss=1.9924
+step 5500: val_loss=2.0442
+step 6000: val_loss=2.0852
+step 6500: val_loss=2.1302
+step 7000: val_loss=2.0014
+step 7500: val_loss=1.9921
+step 8000: val_loss=1.9696
+step 8500: val_loss=2.0167
+step 9000: val_loss=1.9878
+step 9500: val_loss=1.9857
+
+loss finale: 1.2118
+
+Example generated:
+----------------------------------------------------------------------------------------------
+That we ever the come:
+Thou rash'd, dost not a man man fear:
+For I seem our kinsman: why, thou hast at the world is a
+pable an Tybalt, we lose are have aeabund at this appy?
+
+RIVERS:
+By him;
+Thou hast red say, Juliet.
+
+GLOUCESTER:
+Why dost thou dost thy husband'st unknown me?
+
+BUCKINGHAM:
+It may be Duke, or didst post be thy death.
+
+GLOUCESTER:
+Art thousand, traitor?
+
+LADY ANNE:
+No, no! plagues; thou rather confiderate by,
+To make say thy peace.
+
+GLOUCESTER:
+Well, ender pardons heaven hold her heart:
+For George foes that it ever revenge of thy day,
+Gives him yoke's pawn revenge a Clarence' book, up troop
+In our airy recompanion, and say 'purpose.'
+
+GLOUCESTER:
+No, but you, offence; eave I enemy,
+Fie, we'll know it is: if it stay are prayer of thus.
+
+LADY ANNE:
+If not well not to you.
+
+GLOUCESTER:
+The other he is my office and have no ground
+To the king golden spleased of anger hearts,
+Like you cross my life.
+
+LADY ANNE:
+And, if it petitude!
+
+GLOUCESTER:
+'Tas it, it is: that were so her
